@@ -37,4 +37,24 @@
 
 
 
+<img width="1270" height="712" alt="Captura de tela 2026-06-25 175027" src="https://github.com/user-attachments/assets/e7954ad8-a3a1-4592-ae88-9698601f7725" />
+
+
+<img width="1276" height="712" alt="Captura de tela 2026-06-25 175005" src="https://github.com/user-attachments/assets/8ec0f3af-1b3f-48e4-b9a5-edb9bb878aa7" />
+
+
+<img width="1276" height="714" alt="Captura de tela 2026-06-25 174928" src="https://github.com/user-attachments/assets/1bb9238b-9329-47a6-9e51-a5e7efe9f8b0" />
+
+
+<img width="1270" height="711" alt="Captura de tela 2026-06-25 174901" src="https://github.com/user-attachments/assets/58511472-4231-43e0-8e82-23c906e4bcac" />
+
+
+<img width="1279" height="716" alt="Captura de tela 2026-06-25 174816" src="https://github.com/user-attachments/assets/d253da24-6e64-4a35-9338-8116597c0381" />
+
+
+<img width="1271" height="712" alt="Captura de tela 2026-06-25 174738" src="https://github.com/user-attachments/assets/451a44bc-153a-4082-a7f3-2508b8e85ce4" />
+
+
+
+
 <img width="1909" height="953" alt="Cadastro2" src="https://github.com/user-attachments/assets/fc97d513-36fa-4953-876e-5e6db08c116a" />
